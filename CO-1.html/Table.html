@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Styled Table</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <h2>Student Details</h2>
+
+    <table border="1">
+        <caption><b>Table Caption</b>: College Student Details</caption>
+        <tr>
+            <th>Department</th>
+            <th>Student Name</th>
+            <th>Year</th>
+        </tr>
+
+        <tr>
+            <td rowspan="2">CSE</td>
+            <td>Ravi</td>
+            <td>II</td>
+        </tr>
+
+        <tr>
+            <td>Sita</td>
+            <td>III</td>
+        </tr>
+
+        <tr>
+            <td>ECE</td>
+            <td>Rahul</td>
+            <td>II</td>
+        </tr>
+    </table>
+
+    <h2>Sales Report</h2>
+
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Product</th>
+                <th>Amount</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>Laptop</td>
+                <td>50000</td>
+            </tr>
+
+            <tr>
+                <td>Mobile</td>
+                <td>20000</td>
+            </tr>
+        </tbody>
+
+        <tfoot>
+            <tr>
+                <th>Total</th>
+                <th>70000</th>
+            </tr>
+        </tfoot>
+    </table>
+    <h2>Exam Results</h2>
+    <table border="1">
+        <caption><b>Mid Term</b>:Theory Exam</caption>
+        <tr>
+            <th>S.No</th>
+            <th>Subject</th>
+            <th>Marks</th>
+        </tr>
+        <tr>
+            <td rowspan="2">1.</td>
+            <td rowspan="2">JAVA</td>
+            <td>30</td>
+        </tr>
+        <tr>
+            <td>30</td>
+        </tr>
+        <tr>
+            <td rowspan="2">2.</td>
+            <td rowspan="2">Maths</td>
+            <td>23</td>
+        </tr>
+        <tr>
+            <td>36</td>
+        </tr>
+        <tr>
+            <td>3.</td>
+            <td colspan="2">Not available</td>
+        </tr>
+    </table>
+
+
+</body>
+</html>
