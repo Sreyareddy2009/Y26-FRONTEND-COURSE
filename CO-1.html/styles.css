@@ -1,5 +1,5 @@
 body {
-    background-color: rgb(184, 214, 124);
+    background-color: rgb(133, 222, 235);
     font-family: Arial, sans-serif;
     text-align:center;
 }
@@ -10,7 +10,7 @@ color: rgb(72, 72, 223);
 
 th 
 {
-color: rgb(50, 70, 3);
+color: rgb(227, 25, 170);
 }
 tr
 {
@@ -19,5 +19,9 @@ tr
 
 td {
 color: rgb(61, 67, 130);
+}
+thead
+{
+color: brown;
 }
 
